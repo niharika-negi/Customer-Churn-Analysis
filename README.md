@@ -133,10 +133,3 @@ data-driven recommendations to improve retention.
 ## Author
 
 **Niharika Negi**
-
-Data Analytics Intern | Workora
-
-## Disclaimer
-
-This project uses synthetic data provided by Workora
-for educational and internship purposes.
