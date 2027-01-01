@@ -1,0 +1,5 @@
+PaymentMethod,Total_Customers,Churned_Customers,Churn Rate (%)
+Cash at store,789,212,26.87
+Net banking,831,201,24.19
+UPI AutoPay,2317,445,19.21
+Credit card,1063,199,18.72
