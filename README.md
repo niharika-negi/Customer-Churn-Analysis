@@ -1,7 +1,5 @@
 # Customer Churn Analysis
 
-## Workora Data Analytics Internship – Task 2
-
 ### Project Overview
 
 This project analyzes customer churn patterns using
